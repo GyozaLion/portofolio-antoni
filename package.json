@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://GyozaLion.github.io/portfolio-antoni",
+  "homepage": "https://gyozalion.github.io/portofolio-antoni",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -34,4 +34,5 @@
     "typescript": "^5.2.2",
     "vite": "^5.1.4"
   }
+
 }
